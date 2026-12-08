@@ -56,4 +56,4 @@ Python · FastAPI · Pydantic · Claude API · pgvector · PostgreSQL · Docker
 
 ## Goal
 
-New AI engineering role or freelance clients after 2027.
+Become an engineer who can build, ship, and secure AI systems — and prove it.
