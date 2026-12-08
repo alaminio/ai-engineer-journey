@@ -14,7 +14,7 @@ Working through *From Senior Full-Stack to AI Engineer* (22 chapters, ~6–9 mon
 | IV. Agents | 13–14 | Safe agents and MCP servers | ⬜ |
 | V. Production AI | 15–17 | Evaluate, monitor, and secure AI features | ⬜ |
 | VI. Senior Interviews | 18–20 | Pass system design and DSA interviews | ⬜ |
-| VII. Capstone + Career | 21–22 | Ship a flagship project and get hired | ⬜ |
+| VII. Capstone + Career | 21–22 | Ship a production-grade AI system and present it with confidence | ⬜ |
 
 ## Structure
 
